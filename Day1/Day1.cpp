@@ -11,6 +11,7 @@ int processDay1Part1(const char* filename) {
         if(currentDepth > previousDepth) counter++;
         previousDepth = currentDepth;
     }
+    input.close();
     return counter;
 }
 
@@ -25,6 +26,7 @@ int processDay1Part2(const char* filename) {
         b = c;
         c = d;
     }
+    input.close();
     return counter;
 }
 
