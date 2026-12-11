@@ -33,5 +33,7 @@ def processDay2Part2(filename: str) -> int:
     return x * y
 
 if __name__ == "__main__":
+    if(len(sys.argv) == 1):
+        print("Merci d'indiquer le nom du fichier de test")
     print(processDay2Part1(sys.argv[1]))
     print(processDay2Part2(sys.argv[1]))
